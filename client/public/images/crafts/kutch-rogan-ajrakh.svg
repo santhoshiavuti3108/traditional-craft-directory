@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Kutch Rogan Tree of Life and Ajrakh Border">
+  <rect width="800" height="560" fill="#172A45"/>
+  <rect x="28" y="28" width="744" height="504" fill="#8C2327" stroke="#F1E4CD" stroke-width="3"/>
+  <!-- Ajrakh Block Border -->
+  <rect x="64" y="64" width="672" height="432" fill="#172A45" stroke="#F1E4CD" stroke-width="3" stroke-dasharray="14 6"/>
+  <rect x="92" y="84" width="616" height="392" fill="#101E33" stroke="#E2A43A" stroke-width="2"/>
+  <!-- Rogan Symmetrical Tree of Life -->
+  <g transform="translate(400,435)" stroke-linecap="round">
+    <path d="M0,0 L0,-275" stroke="#E2A43A" stroke-width="8"/>
+    <path d="M0,-60 C-70,-85 -125,-125 -155,-175" fill="none" stroke="#E2A43A" stroke-width="5"/>
+    <path d="M0,-60 C70,-85 125,-125 155,-175" fill="none" stroke="#E2A43A" stroke-width="5"/>
+    <path d="M0,-145 C-55,-170 -95,-215 -112,-260" fill="none" stroke="#F1E4CD" stroke-width="4"/>
+    <path d="M0,-145 C55,-170 95,-215 112,-260" fill="none" stroke="#F1E4CD" stroke-width="4"/>
+    <circle cx="0" cy="-295" r="24" fill="#D95338" stroke="#F1E4CD" stroke-width="3"/>
+    <circle cx="-158" cy="-180" r="20" fill="#3F8C6D" stroke="#F1E4CD" stroke-width="3"/>
+    <circle cx="158" cy="-180" r="20" fill="#3F8C6D" stroke="#F1E4CD" stroke-width="3"/>
+    <circle cx="-114" cy="-265" r="16" fill="#E2A43A" stroke="#F1E4CD" stroke-width="2.5"/>
+    <circle cx="114" cy="-265" r="16" fill="#E2A43A" stroke="#F1E4CD" stroke-width="2.5"/>
+    <circle cx="-68" cy="-118" r="12" fill="#D95338" stroke="#F1E4CD" stroke-width="2"/>
+    <circle cx="68" cy="-118" r="12" fill="#D95338" stroke="#F1E4CD" stroke-width="2"/>
+  </g>
+  <text x="400" y="516" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="4" fill="#F1E4CD">KUTCH ROGAN &amp; AJRAKH CRAFT • GUJARAT</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Madhubani Mithila Art Motif">
+  <rect width="800" height="560" fill="#F6ECD9"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#1E1B18" stroke-width="5"/>
+  <rect x="38" y="38" width="724" height="484" fill="none" stroke="#B84A2D" stroke-width="3"/>
+  <rect x="52" y="52" width="696" height="456" fill="none" stroke="#1E1B18" stroke-width="2" stroke-dasharray="10 6"/>
+  <!-- Central Mithila Lotus & Sun -->
+  <g transform="translate(400,265)">
+    <circle r="155" fill="#E9B44C" stroke="#1E1B18" stroke-width="4"/>
+    <circle r="132" fill="#F6ECD9" stroke="#1E1B18" stroke-width="3"/>
+    <g stroke="#1E1B18" stroke-width="3" fill="#C94A2D">
+      <path d="M0,-125 C28,-85 28,-45 0,-18 C-28,-45 -28,-85 0,-125Z"/>
+      <path d="M0,125 C28,85 28,45 0,18 C-28,45 -28,85 0,125Z"/>
+      <path d="M-125,0 C-85,-28 -45,-28 -18,0 C-45,28 -85,28 -125,0Z"/>
+      <path d="M125,0 C85,-28 45,-28 18,0 C45,28 85,28 125,0Z"/>
+    </g>
+    <g stroke="#1E1B18" stroke-width="2.5" fill="#2A6274" transform="rotate(45)">
+      <path d="M0,-118 C22,-80 22,-42 0,-18 C-22,-42 -22,-80 0,-118Z"/>
+      <path d="M0,118 C22,80 22,42 0,18 C-22,42 -22,80 0,118Z"/>
+      <path d="M-118,0 C-80,-22 -42,-22 -18,0 C-42,22 -80,22 -118,0Z"/>
+      <path d="M118,0 C80,-22 42,-22 18,0 C42,22 80,22 118,0Z"/>
+    </g>
+    <circle r="34" fill="#E9B44C" stroke="#1E1B18" stroke-width="3.5"/>
+    <circle r="14" fill="#C94A2D" stroke="#1E1B18" stroke-width="2.5"/>
+  </g>
+  <!-- Mithila Fish Pair -->
+  <g transform="translate(155,265)" stroke="#1E1B18" stroke-width="3">
+    <path d="M-55,0 C-20,-42 35,-36 58,0 C35,36 -20,42 -55,0Z" fill="#3F6A4E"/>
+    <path d="M55,0 L82,-22 L75,0 L82,22 Z" fill="#E9B44C"/>
+    <circle cx="-26" cy="-6" r="5" fill="#F6ECD9"/>
+    <path d="M-10,-22 L-10,22 M5,-24 L5,24 M20,-20 L20,20" stroke="#F6ECD9" stroke-width="2"/>
+  </g>
+  <g transform="translate(645,265) scale(-1,1)" stroke="#1E1B18" stroke-width="3">
+    <path d="M-55,0 C-20,-42 35,-36 58,0 C35,36 -20,42 -55,0Z" fill="#3F6A4E"/>
+    <path d="M55,0 L82,-22 L75,0 L82,22 Z" fill="#E9B44C"/>
+    <circle cx="-26" cy="-6" r="5" fill="#F6ECD9"/>
+    <path d="M-10,-22 L-10,22 M5,-24 L5,24 M20,-20 L20,20" stroke="#F6ECD9" stroke-width="2"/>
+  </g>
+  <text x="400" y="495" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="4" fill="#1E1B18">MADHUBANI MITHILA PAINTING • BIHAR</text>
+</svg>

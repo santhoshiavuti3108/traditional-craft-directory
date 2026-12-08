@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Bidar Bidriware Silver-Inlaid Surahi">
+  <rect width="800" height="560" fill="#23252A"/>
+  <rect x="28" y="28" width="744" height="504" fill="#17191D" stroke="#D9DEE7" stroke-width="2.5"/>
+  <!-- Corner Silver Tarkashi Filigree -->
+  <g stroke="#D9DEE7" stroke-width="2" fill="none" opacity="0.65">
+    <path d="M52,92 L52,52 L92,52 M748,92 L748,52 L708,52 M52,468 L52,508 L92,508 M748,468 L748,508 L708,508"/>
+  </g>
+  <!-- Bidri Surahi Vessel -->
+  <g transform="translate(400,275)">
+    <path d="M-42,155 L42,155 L34,132 L-34,132 Z" fill="#111215" stroke="#E6ECF5" stroke-width="2.5"/>
+    <path d="M-34,132 C-122,95 -122,-18 -26,-56 L-18,-156 L18,-156 L26,-56 C122,-18 122,95 34,132 Z" fill="#121418" stroke="#E6ECF5" stroke-width="3"/>
+    <ellipse cx="0" cy="-156" rx="28" ry="8" fill="#1E2026" stroke="#E6ECF5" stroke-width="2.5"/>
+    <!-- Silver Phooljhadi Inlay -->
+    <g stroke="#F1F5FA" stroke-width="2.5" fill="none">
+      <circle cx="0" cy="36" r="48" stroke-dasharray="6 5"/>
+      <circle cx="0" cy="36" r="14" fill="#F1F5FA"/>
+      <path d="M0,-10 L0,82 M-46,36 L46,36 M-32,4 L32,68 M-32,68 L32,4"/>
+      <path d="M-18,-95 L18,-95 M-20,-118 L20,-118 M0,-145 L0,-60"/>
+    </g>
+  </g>
+  <text x="400" y="502" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="4" fill="#E6ECF5">BIDAR BIDRIWARE METALCRAFT • KARNATAKA</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Raghurajpur Odisha Patachitra Scroll Panel">
+  <rect width="800" height="560" fill="#B63226"/>
+  <!-- Double Ornamental Shankha Border -->
+  <rect x="26" y="26" width="748" height="508" fill="none" stroke="#F8EED8" stroke-width="5"/>
+  <rect x="44" y="44" width="712" height="472" fill="#E39B33" stroke="#1E1815" stroke-width="3"/>
+  <rect x="64" y="64" width="672" height="432" fill="#B63226" stroke="#F8EED8" stroke-width="3"/>
+  <!-- Central Sacred Mandala & Lotus -->
+  <g transform="translate(400,268)">
+    <circle r="158" fill="#1F242D" stroke="#F8EED8" stroke-width="5"/>
+    <circle r="142" fill="none" stroke="#E39B33" stroke-width="3" stroke-dasharray="10 6"/>
+    <!-- Patachitra Floral Petals -->
+    <g fill="#F8EED8" stroke="#1E1815" stroke-width="2">
+      <circle cx="0" cy="-118" r="14"/>
+      <circle cx="84" cy="-84" r="14"/>
+      <circle cx="118" cy="0" r="14"/>
+      <circle cx="84" cy="84" r="14"/>
+      <circle cx="0" cy="118" r="14"/>
+      <circle cx="-84" cy="84" r="14"/>
+      <circle cx="-118" cy="0" r="14"/>
+      <circle cx="-84" cy="-84" r="14"/>
+    </g>
+    <!-- Iconic Round Patachitra Eyes & Tilak -->
+    <circle cx="-46" cy="-16" r="24" fill="#F8EED8" stroke="#1E1815" stroke-width="3"/>
+    <circle cx="46" cy="-16" r="24" fill="#F8EED8" stroke="#1E1815" stroke-width="3"/>
+    <circle cx="-46" cy="-16" r="10" fill="#1E1815"/>
+    <circle cx="46" cy="-16" r="10" fill="#1E1815"/>
+    <path d="M0,-74 L-12,-42 L0,-28 L12,-42 Z" fill="#E39B33" stroke="#F8EED8" stroke-width="2"/>
+    <path d="M-54,48 Q0,88 54,48" fill="none" stroke="#B63226" stroke-width="10" stroke-linecap="round"/>
+    <path d="M-54,48 Q0,88 54,48" fill="none" stroke="#F8EED8" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="512" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="4" fill="#F8EED8">RAGHURAJPUR PATACHITRA • ODISHA</text>
+</svg>

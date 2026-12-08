@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Bastar Dhokra Lost-Wax Brass Metalcraft">
+  <rect width="800" height="560" fill="#3D261C"/>
+  <rect x="28" y="28" width="744" height="504" fill="#4E3124" stroke="#D5A048" stroke-width="3"/>
+  <!-- Dhokra Bull in Lost-Wax Spiral Style -->
+  <g transform="translate(400,285)" stroke="#D5A048" fill="none">
+    <rect x="-135" y="102" width="270" height="16" rx="4" fill="#C48F3B" stroke="#2B1810" stroke-width="2"/>
+    <!-- Legs -->
+    <rect x="-98" y="34" width="16" height="68" fill="#C48F3B" stroke="#2B1810" stroke-width="2"/>
+    <rect x="-64" y="38" width="15" height="64" fill="#B57E2C" stroke="#2B1810" stroke-width="2"/>
+    <rect x="48" y="38" width="15" height="64" fill="#B57E2C" stroke="#2B1810" stroke-width="2"/>
+    <rect x="82" y="34" width="16" height="68" fill="#C48F3B" stroke="#2B1810" stroke-width="2"/>
+    <!-- Coiled Wax-Thread Body -->
+    <rect x="-112" y="-32" width="224" height="72" rx="34" fill="#C48F3B" stroke="#2B1810" stroke-width="2.5"/>
+    <path d="M-85,-32 L-85,40 M-62,-32 L-62,40 M-39,-32 L-39,40 M-16,-32 L-16,40 M7,-32 L7,40 M30,-32 L30,40 M53,-32 L53,40 M76,-32 L76,40" stroke="#7A4B16" stroke-width="3"/>
+    <!-- Hump & Neck -->
+    <circle cx="-68" cy="-46" r="24" fill="#D5A048" stroke="#2B1810" stroke-width="2.5"/>
+    <circle cx="-126" cy="-44" r="32" fill="#D5A048" stroke="#2B1810" stroke-width="2.5"/>
+    <!-- Horns -->
+    <path d="M-132,-74 C-144,-128 -108,-146 -84,-122" stroke="#E5B863" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-116,-74 C-108,-122 -74,-138 -56,-116" stroke="#C48F3B" stroke-width="7" stroke-linecap="round"/>
+    <!-- Coiled Eyes -->
+    <circle cx="-142" cy="-48" r="8" fill="#2B1810" stroke="#E5B863" stroke-width="3"/>
+    <!-- Tail -->
+    <path d="M112,-14 C146,-10 144,44 132,68" stroke="#D5A048" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="502" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="4" fill="#F2D7A4">BASTAR DHOKRA LOST-WAX CRAFT • CHHATTISGARH</text>
+</svg>

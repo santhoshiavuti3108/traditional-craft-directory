@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Varanasi Banarasi Silk Zari Brocade">
+  <rect width="800" height="560" fill="#6D1221"/>
+  <rect x="24" y="24" width="752" height="512" fill="none" stroke="#E8C266" stroke-width="6"/>
+  <rect x="40" y="40" width="720" height="480" fill="none" stroke="#E8C266" stroke-width="2" stroke-dasharray="8 6"/>
+  <!-- Gold Zari Border Bands -->
+  <rect x="40" y="40" width="720" height="58" fill="#8B1E2F" stroke="#E8C266" stroke-width="2"/>
+  <rect x="40" y="462" width="720" height="58" fill="#8B1E2F" stroke="#E8C266" stroke-width="2"/>
+  <!-- Repeating Kadhua Floral Medallions -->
+  <g fill="none" stroke="#E8C266" stroke-width="3">
+    <g transform="translate(210,275)">
+      <path d="M0,-95 C55,-55 55,55 0,95 C-55,55 -55,-55 0,-95Z" fill="#7C1627"/>
+      <circle r="28" fill="#E8C266" opacity="0.9"/>
+      <circle r="14" fill="#6D1221"/>
+      <path d="M0,-70 C18,-45 18,-25 0,-12 C-18,-25 -18,-45 0,-70Z" fill="#F6DF98"/>
+      <path d="M0,70 C18,45 18,25 0,12 C-18,25 -18,45 0,70Z" fill="#F6DF98"/>
+    </g>
+    <g transform="translate(400,275) scale(1.15)">
+      <path d="M0,-95 C55,-55 55,55 0,95 C-55,55 -55,-55 0,-95Z" fill="#7C1627"/>
+      <circle r="28" fill="#E8C266" opacity="0.9"/>
+      <circle r="14" fill="#6D1221"/>
+      <path d="M0,-70 C18,-45 18,-25 0,-12 C-18,-25 -18,-45 0,-70Z" fill="#F6DF98"/>
+      <path d="M0,70 C18,45 18,25 0,12 C-18,25 -18,45 0,70Z" fill="#F6DF98"/>
+    </g>
+    <g transform="translate(590,275)">
+      <path d="M0,-95 C55,-55 55,55 0,95 C-55,55 -55,-55 0,-95Z" fill="#7C1627"/>
+      <circle r="28" fill="#E8C266" opacity="0.9"/>
+      <circle r="14" fill="#6D1221"/>
+      <path d="M0,-70 C18,-45 18,-25 0,-12 C-18,-25 -18,-45 0,-70Z" fill="#F6DF98"/>
+      <path d="M0,70 C18,45 18,25 0,12 C-18,25 -18,45 0,70Z" fill="#F6DF98"/>
+    </g>
+  </g>
+  <text x="400" y="497" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="4" fill="#F6DF98">BANARASI ZARI BROCADE • UTTAR PRADESH</text>
+</svg>

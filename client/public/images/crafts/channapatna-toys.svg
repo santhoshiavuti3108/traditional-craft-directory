@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Channapatna Turned Lacquerware Toys">
+  <rect width="800" height="560" fill="#F4EAD8"/>
+  <rect x="28" y="28" width="744" height="504" fill="#FAF4E8" stroke="#C88A2B" stroke-width="3"/>
+  <ellipse cx="400" cy="435" rx="270" ry="22" fill="#DFD1BA"/>
+  <!-- Stacking Lacquer Toy Left -->
+  <g transform="translate(230,275)">
+    <rect x="-54" y="100" width="108" height="44" rx="20" fill="#B84A2D"/>
+    <rect x="-46" y="54" width="92" height="44" rx="18" fill="#E2A42C"/>
+    <rect x="-38" y="10" width="76" height="42" rx="16" fill="#3F6A4E"/>
+    <rect x="-30" y="-32" width="60" height="40" rx="14" fill="#23486A"/>
+    <circle cx="0" cy="-64" r="30" fill="#F2C894" stroke="#6E3B1E" stroke-width="2"/>
+    <path d="M-24,-74 C-16,-96 16,-96 24,-74" fill="#1F242B"/>
+    <circle cx="-9" cy="-65" r="3" fill="#1F242B"/>
+    <circle cx="9" cy="-65" r="3" fill="#1F242B"/>
+    <path d="M-7,-54 Q0,-48 7,-54" fill="none" stroke="#B84A2D" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- Center Tall Lacquered Peg Doll -->
+  <g transform="translate(410,255)">
+    <path d="M-64,162 C-68,65 -42,0 0,0 C42,0 68,65 64,162 Z" fill="#C23B2B"/>
+    <rect x="-52" y="75" width="104" height="22" rx="8" fill="#E7AE34"/>
+    <rect x="-58" y="110" width="116" height="18" rx="7" fill="#3F6A4E"/>
+    <circle cx="0" cy="-42" r="42" fill="#F4CC9C"/>
+    <path d="M-38,-50 C-26,-92 26,-92 38,-50 Z" fill="#23486A"/>
+    <circle cx="-13" cy="-40" r="4" fill="#1C2026"/>
+    <circle cx="13" cy="-40" r="4" fill="#1C2026"/>
+    <circle cx="0" cy="-54" r="4" fill="#C23B2B"/>
+    <path d="M-10,-25 Q0,-17 10,-25" fill="none" stroke="#8C1D24" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Right Spinning Top -->
+  <g transform="translate(590,320)">
+    <polygon points="0,102 -54,18 54,18" fill="#E2A42C"/>
+    <ellipse cx="0" cy="18" rx="58" ry="18" fill="#23486A"/>
+    <ellipse cx="0" cy="6" rx="46" ry="14" fill="#B84A2D"/>
+    <rect x="-8" y="-34" width="16" height="36" rx="6" fill="#3F6A4E"/>
+    <circle cx="0" cy="-40" r="11" fill="#E2A42C"/>
+  </g>
+  <text x="400" y="502" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="4" fill="#2B2118">CHANNAPATNA LACQUERWARE • KARNATAKA</text>
+</svg>

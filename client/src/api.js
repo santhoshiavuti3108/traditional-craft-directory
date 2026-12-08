@@ -1,4 +1,4 @@
-const API_BASE = import.meta.env.VITE_API_URL || 'https:traditional-craft-directory-obfz.onrender.com/api';
+const API_BASE = import.meta.env.VITE_API_URL || 'https://traditional-craft-directory-obfz.onrender.com/api';
 
 export function getAdminToken() {
   return localStorage.getItem('tcd_admin_token') || '';
